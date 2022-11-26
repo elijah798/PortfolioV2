@@ -1,3 +1,34 @@
+
+
+
+@keyframes background-pan {
+    from {
+        background-position: 0% center;
+    }
+    to {
+        background-position: -200% center;
+    }
+    
+}
+
+@keyframes scale {
+    from, to {
+        transform: scale(0);
+    }
+    50% {
+        transform: scale(1);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(180deg);
+    }
+}
+
 body{
     background-color: #0D1B2A;
     color: #FFFFFF;
@@ -20,14 +51,173 @@ body{
     padding: 0 50px;
     box-sizing: border-box;
 }
-.nav a{
+
+.nav_links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+}
+.hero{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 100vh;
+    background-color: #0D1B2A;
     color: #FFFFFF;
-    text-decoration: none;
-    font-size: 20px;
+    padding: 0 50px;
+    box-sizing: border-box;
+    margin: 100px 0px;
+}
+
+.hero_text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+}
+h1{
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#hero_p{
+    font-size: 21px;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 0px;
 }
 
 a{
+    margin: auto 20px;
     text-decoration: none;
     color: #FFFFFF;
+}
 
+.roles{
+   display: flex;
+   flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background-color: #0D1B2A;
+    color: #FFFFFF;
+   
+   
+}
+   
+#first{
+    margin-top: 50px;
+    font-size: 45px;
+    background: -webkit-linear-gradient(RGBA(255,255,255,0), RGBA(255,255,255,.15));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#second{
+    margin-top: -35px;
+    font-size: 45px;
+    background: -webkit-linear-gradient(RGBA(255,255,255,.15), RGBA(255,255,255,.25));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#third{
+    margin-top: -35px;
+    font-size: 45px;
+    background: -webkit-linear-gradient(RGBA(255,255,255,.25), RGBA(255,255,255,.75));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#fourth{
+    margin-top: -35px;
+    font-size: 45px;
+    color: #FFFFFF;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+#fifth{
+    margin-top: -35px;
+    font-size: 45px;
+    background: -webkit-linear-gradient(RGBA(255,255,255,.75), RGBA(255,255,255,.25));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#sixth{
+    margin-top: -35px;
+    font-size: 45px;
+    background: -webkit-linear-gradient(RGBA(255,255,255,.25), RGBA(255,255,255,.15));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#seventh{
+    margin-top: -35px;
+    font-size: 45px;
+    background: -webkit-linear-gradient(RGBA(255,255,255,.15), RGBA(255,255,255,0));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main_text{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: -35px 0px;
+}
+
+.fancy_text{
+    animation: background-pan 3s linear infinite;
+    background: linear-gradient(
+        to right,
+        #ADD5CA,
+        #4a8d7a,
+        #ADD5CA
+    );
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    white-space: nowrap;
+}
+
+.fancy_stars{
+    --size: clamp(20px, 1.5w, 30px);
+
+    animation: scale 700ms ease forwards;
+    display: block;
+    height: 20px;
+    left: var(--star-left);
+    position: absolute;
+    top: var(--star-top);
+    width: 20px;
+}
+
+.fancy_stars > svg {
+    animation: rotate 1000ms linear infinite;
+    display: block;
+    opacity: 0.7;
+}
+
+.fancy_stars > svg > path {
+    fill: #4a8d7a;
+}
+
+.fancy{
+    display: inline-block;
+    position: relative;
+}
+
+.hero_image{
+    max-width: 750px;
+    height: auto;
+    border-radius: 100%;
 }
