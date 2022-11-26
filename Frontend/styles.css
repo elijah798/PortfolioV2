@@ -1,0 +1,33 @@
+body{
+    background-color: #0D1B2A;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Open Sans', sans-serif;
+
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: #0D1B2A;
+    color: #FFFFFF;
+    padding: 0 50px;
+    box-sizing: border-box;
+}
+.nav a{
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: #FFFFFF;
+
+}
