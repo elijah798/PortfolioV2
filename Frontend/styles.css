@@ -243,8 +243,165 @@ h1{
     margin: 0 0;
 }
 
+.divider{
+    background-color: #4a8d7a;
+    height: 1px;
+    width: 100%;
+    margin: 30px;
+}
 
-/* when window gets too small change hero div to column */
+
+.about{
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0 10vw;
+}
+
+
+.summary{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.summary > p{
+    margin: 20px 7vh;
+}
+.italics {
+    font-style: italic;
+}
+
+.about p {
+    font-size: 2vw;
+}
+.title {
+    font-size: 9vw;
+}
+
+.title-small {
+    font-size: 3.5vw;
+    text-decoration: underline;
+}
+.short {
+    width: 75%;
+}
+
+.education > p{
+    font-size: 2.5vw;
+}
+
+.skills {
+    display: flex;
+    flex-direction: row;
+}
+
+.skills >p {
+    margin: 20px;
+}
+.projects{
+    margin-top: 50px;
+    
+}
+
+.project-card {
+    display:flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    margin: 50px;
+    
+}
+
+
+
+.image{
+    margin: 25px;
+}
+
+
+.project-card > p{
+    margin: 25px;
+    font-size: 2vw;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    margin-bottom: 10px;
+}
+
+.content > p{
+    margin: 10px 0;
+    font-size: 2vw;
+}
+
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    width: 77vw;
+    margin: 50px 0;
+    padding: 20px;
+    background-color: #4a8d7a;
+}
+
+/* stylize form */
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0;
+}
+label {
+    font-size: 2vw;
+    margin: 10px 0;
+}
+input {
+    font-size: 2vw;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #4a8d7a;
+}
+textarea {
+    font-size: 2vw;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #4a8d7a;
+}
+button {
+    font-size: 2vw;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #4a8d7a;
+    background-color: #4a8d7a;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.textspace{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+
 
 @media screen and (max-width: 1180px) {
     body{
