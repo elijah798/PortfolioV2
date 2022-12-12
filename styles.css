@@ -243,7 +243,7 @@ h1{
     background-color: #4a8d7a;
     height: 1px;
     width: 100%;
-    margin: 30px;
+    margin: 30px auto;
 }
 
 
@@ -419,6 +419,40 @@ button {
         margin: 0 50px;
     }
 
+    .nav{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 10vh;
+        color: #FFFFFF;
+        padding: 0 50px;
+        box-sizing: border-box;
+        margin:0px 0px;
+    }
+    .nav_links{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        color: #FFFFFF;
+        padding: 0 50px;
+        box-sizing: border-box;
+        margin:0px 0px;
+    }
+    .nav_links > a {
+        margin: 0;
+        font-size: 1.5vw;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+    
+
+
+
     a {
         margin: 0;
         font-size: 4vw;
@@ -485,7 +519,172 @@ button {
         margin: 0 0;
     }
 
-    
+    .about{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: left;
+        width: 100%;
+        height: 100%;
+        background-color: #0D1B2A;
+        color: #FFFFFF;
+        margin: 0 0;
+    }
+
+    .about > .title{
+        font-size: 8vw;
+        margin: 0 0;
+    }
+
+    .summary{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .summary > p{
+        font-size: 8vw;
+        margin: 20px auto;
+    }
+
+    .skills{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .skills > p{
+        font-size: 8vw;
+        margin: 0 0;
+    }
+
+    .education{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .education > p{
+        font-size: 8vw;
+        margin: 50px 0;
+    }
+
+    #projects{
+        width: 75vw;
+    }
+
+    .project-card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0 10px;
+        margin: 20px 0;
+        background-color: #4a8d7a;
+        border-radius: 10px;
+    }
+
+    .project-card > p{
+        font-size: 5vw;
+        margin: 0 0;
+    }
+
+    .project-card > .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0 10px;
+        margin: 0 0;
+    }
+
+    .project-card > .content > p{
+        font-size: 1.6rem;
+        padding: 10px;
+        margin: 0 0;
+    }
+
+    .project-card > img{
+        width: 80%;
+        height: 80%;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .contact{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 35px;
+        width: 77vw;
+        margin: 50px 0;
+        padding: 20px;
+        background-color: #4a8d7a;
+        border-radius: 10px;
+    }
+
+    /* stylize form */
+
+    form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 0;
+    }
+
+    label {
+        font-size: 8vw;
+        margin: 5px 0;
+    }
+
+    input {
+        font-size: 3vw;
+        margin: 10px 0;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #4a8d7a;
+    }
+
+    textarea {
+        font-size: 3vw;
+        margin: auto;
+        
+        border-radius: 5px;
+        border: 1px solid #4a8d7a;
+    }
+
+    button {
+        font-size: 5vw;
+        margin: 10px 0;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #4a8d7a;
+        background-color: #4a8d7a;
+        color: #FFFFFF;
+        cursor: pointer;
+    }
+
+    .title{
+        font-size: 8vw;
+        margin: 0 0;
+    }
+
+    .textspace{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .title-small{
+        font-size: 8vw;
+        margin: 0 0;
+    }
     /* when window gets too small change hero div to column */
     
     .hero_image{
