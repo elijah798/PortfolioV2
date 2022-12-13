@@ -46,9 +46,10 @@ fetch(projectjson)
           <div class="content">
             <p class="title">${projectTitle}</p>
             <p class="description">${projectDescription}</p>
-            <p class="links">${projectLink}</p>
+            <a class="links" href="${projectLink}">Github</a>
             </div>
-      </div>`
+      </div>
+      <div class="divider short"></div>`
     
     document.getElementById('projects').innerHTML += projectHTML;
   }

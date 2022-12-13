@@ -323,14 +323,19 @@ h1{
     flex-direction: row;
     justify-content: left;
     align-items: center;
-    margin: 50px;
+    margin: 50px auto;
     
 }
 
 
 
 .image{
-    margin: 25px;
+    width: 30vw;
+    height: 30vw;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 0 50px;
+
 }
 
 
@@ -350,6 +355,17 @@ h1{
 .content > p{
     margin: 10px 0;
     font-size: 2vw;
+}
+
+.content > .title{
+    font-size: 3vw;
+    text-decoration: underline;
+}
+
+.content > a{
+    font-size: 2vw;
+    text-decoration: underline;
+    margin: 0;
 }
 
 
@@ -583,7 +599,7 @@ button {
         align-items: center;
         padding: 0 10px;
         margin: 20px 0;
-        background-color: #4a8d7a;
+        /* background-color: #4a8d7a; */
         border-radius: 10px;
     }
 
@@ -598,10 +614,16 @@ button {
         justify-content: center;
         align-items: center;
         padding: 0 10px;
-        margin: 0 0;
+        margin: 50px 10px;
     }
 
     .project-card > .content > p{
+        font-size: 1.6rem;
+        padding: 10px;
+        margin: 0 0;
+    }
+
+    .project-card > .content > a{
         font-size: 1.6rem;
         padding: 10px;
         margin: 0 0;
@@ -612,6 +634,7 @@ button {
         height: 80%;
         object-fit: cover;
         border-radius: 10px;
+        margin: 50px 0;
     }
 
     .contact{
