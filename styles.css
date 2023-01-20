@@ -232,8 +232,8 @@ h1{
 
 /* turn image into a circle */
 .hero_image{
-    border-radius: 50%;
-    width: 50vw;
+    clip-path: circle();
+    width: 55vw;
     max-height: 100%;
     object-fit: cover;
     margin: 0 0;
