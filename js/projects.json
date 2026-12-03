@@ -1,7 +1,18 @@
 {
     "projects": [
-        {"title":"Inventory Management Application", "link": "https://github.com/elijah798/Inventory-Mangement-Application-QKM2", "description":"Inventory Management App is a Java, JavaFX app for tracking inventory in a business setting. It is built with Java, JavaFX for the UI. It incorporates Classes and Interfaces, Object Oriented Principles, Application Development, Exception Handling, and User Interface Development.", "image":"/images/InventoryMgmt.png" },
-        {"title":"Client Scheduling Application", "link": "https://github.com/elijah798/QAM2-client-scheduling", "description":"Client Scheduling App is a Java/JavaFX app for scheduling clients. Using a provided Database customers can be added, modified, deleted. Appointments can be Created Read Updated And Deleted. Demonstrates Database and File Servers techniques, Lambda Functions, Java Collections, Localization API and Date/Time API, And Advanced Exception Control techniques. JDBC library is used to access and manipulate database.", "image":"/images/ClientScheduling.png" }
+        {
+            "title": "Inventory Management Application",
+            "link": "https://github.com/elijah798/Inventory-Mangement-Application-QKM2",
+            "description": "A Java / JavaFX app for tracking inventory in a business setting. Built around classes and interfaces, object-oriented principles, exception handling, and a clean JavaFX user interface.",
+            "image": "images/InventoryMgmt.png",
+            "tags": ["Java", "JavaFX", "OOP"]
+        },
+        {
+            "title": "Client Scheduling Application",
+            "link": "https://github.com/elijah798/QAM2-client-scheduling",
+            "description": "A Java / JavaFX app for scheduling clients. Customers and appointments get full CRUD against a database via JDBC, with lambdas, Java collections, the Localization and Date/Time APIs, and robust exception handling.",
+            "image": "images/ClientScheduling.png",
+            "tags": ["Java", "JavaFX", "JDBC", "SQL"]
+        }
     ]
-        
 }
